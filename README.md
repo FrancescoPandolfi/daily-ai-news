@@ -168,3 +168,7 @@ Di default sono `true`. Dopo averli cambiati ricrea il container
   non ripubblicare gli articoli.
 - Ogni raccolta usa l'API di OpenAI e di Tavily: tieni d'occhio i costi,
   soprattutto se aggiungi molti argomenti.
+
+---
+
+Sviluppato da [Francesco Pandolfi](https://francescopandolfi.it/).
